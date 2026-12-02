@@ -1,0 +1,97 @@
+<?xml version="1.0"?>
+
+<resultset statement="SELECT * FROM alumno
+LIMIT 0, 1000
+"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+	<row>
+		<field name="Matricula">101</field>
+		<field name="Nombre">Ana</field>
+		<field name="FechaNacimiento">2004-05-12</field>
+	</row>
+
+	<row>
+		<field name="Matricula">102</field>
+		<field name="Nombre">Luis</field>
+		<field name="FechaNacimiento">2003-08-20</field>
+	</row>
+
+	<row>
+		<field name="Matricula">103</field>
+		<field name="Nombre">Pimpon</field>
+		<field name="FechaNacimiento">2004-02-15</field>
+	</row>
+
+	<row>
+		<field name="Matricula">104</field>
+		<field name="Nombre">Mariana</field>
+		<field name="FechaNacimiento">2005-11-10</field>
+	</row>
+
+	<row>
+		<field name="Matricula">105</field>
+		<field name="Nombre">Ana Laura</field>
+		<field name="FechaNacimiento">2003-08-20</field>
+	</row>
+
+	<row>
+		<field name="Matricula">106</field>
+		<field name="Nombre">anarillo</field>
+		<field name="FechaNacimiento">2004-02-15</field>
+	</row>
+
+	<row>
+		<field name="Matricula">107</field>
+		<field name="Nombre">andres</field>
+		<field name="FechaNacimiento">2005-11-10</field>
+	</row>
+
+	<row>
+		<field name="Matricula">108</field>
+		<field name="Nombre">Sofía</field>
+		<field name="FechaNacimiento">2004-09-07</field>
+	</row>
+
+	<row>
+		<field name="Matricula">109</field>
+		<field name="Nombre">Diego</field>
+		<field name="FechaNacimiento">2003-06-25</field>
+	</row>
+
+	<row>
+		<field name="Matricula">110</field>
+		<field name="Nombre">Paola</field>
+		<field name="FechaNacimiento">2005-01-14</field>
+	</row>
+
+	<row>
+		<field name="Matricula">111</field>
+		<field name="Nombre">Ricardo</field>
+		<field name="FechaNacimiento">2004-10-30</field>
+	</row>
+
+	<row>
+		<field name="Matricula">112</field>
+		<field name="Nombre">Fernanda</field>
+		<field name="FechaNacimiento">2005-04-22</field>
+	</row>
+
+	<row>
+		<field name="Matricula">113</field>
+		<field name="Nombre">Alejandro</field>
+		<field name="FechaNacimiento">2003-11-05</field>
+	</row>
+
+	<row>
+		<field name="Matricula">114</field>
+		<field name="Nombre">Mónica</field>
+		<field name="FechaNacimiento">2006-03-08</field>
+	</row>
+
+	<row>
+		<field name="Matricula">115</field>
+		<field name="Nombre">Javier</field>
+		<field name="FechaNacimiento">2004-08-16</field>
+	</row>
+</resultset>
